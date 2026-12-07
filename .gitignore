@@ -1,0 +1,16 @@
+# Generated reports and logs
+Reports*.htm
+Reports*.html
+Log*.log
+*.htm
+*.html
+*.log
+*.csv
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+.vscode/
